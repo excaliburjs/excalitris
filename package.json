@@ -3,6 +3,7 @@
   "version": "1.2.0",
   "description": "Excalibur TypeScript template for Vite",
   "main": "src/main.ts",
+  "type": "module",
   "scripts": {
     "dev": "vite --host",
     "start": "vite",
@@ -28,18 +29,18 @@
   },
   "homepage": "https://github.com/excaliburjs/template-ts-vite#readme",
   "dependencies": {
-    "@fontsource-variable/outfit": "^5.2.7",
-    "@types/react": "^19.1.12",
-    "@types/react-dom": "^19.1.9",
-    "excalibur": "^1.0.0",
-    "react": "^19.1.1",
-    "react-dom": "^19.1.1",
-    "zod": "^4.6.6"
+    "@fontsource-variable/outfit": "^6.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "excalibur": "^1.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@playwright/test": "^1.55.1",
-    "@types/node": "^22.10.2",
-    "typescript": "5.9.2",
-    "vite": "6.4.4"
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
   }
 }

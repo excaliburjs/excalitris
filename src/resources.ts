@@ -15,7 +15,6 @@ class DevLoader extends Loader {
 }
 
 export const loader = new DevLoader();
-process.env.NODE_ENV === 'development' ? new DevLoader() : new Loader();
 
 for (const res of Object.values(Resources)) {
   loader.addResource(res);

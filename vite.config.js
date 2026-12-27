@@ -14,9 +14,9 @@ export default defineConfig({
   build: {
     assetsInlineLimit: 0, // excalibur cannot handle inlined xml in prod mode
     sourcemap: true,
-    // Vite uses rollup currently for prod builds so a separate config is needed
+    // Vite uses rolldown for prod builds so a separate config is needed
     // to keep vite from bundling ESM together with commonjs
-    rollupOptions: {
+    rolldownOptions: {
       output: {
         format: 'umd',
       },
